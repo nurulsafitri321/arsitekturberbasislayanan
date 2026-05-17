@@ -1,0 +1,1 @@
+docker run --detach --hostname my-rabbit --name some-rabbit --env RABBITMQ_DEFAULT_USER=user --env RABBITMQ_DEFAULT_PASS=password --publish 15672:15672 --publish 5672:5672 rabbitmq:management

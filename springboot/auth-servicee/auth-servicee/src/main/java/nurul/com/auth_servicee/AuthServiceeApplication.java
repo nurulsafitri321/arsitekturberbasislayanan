@@ -1,0 +1,13 @@
+package nurul.com.auth_servicee;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class AuthServiceeApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(AuthServiceeApplication.class, args);
+	}
+
+}
